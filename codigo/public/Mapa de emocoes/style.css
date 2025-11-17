@@ -1,0 +1,385 @@
+:root {
+  /* Cores principais */
+  --background: 0 0% 100%;
+  --foreground: 240 10% 3.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 10% 3.9%;
+  --primary: 263 70% 50%;
+  --primary-foreground: 0 0% 98%;
+  --primary-glow: 263 70% 65%;
+  --secondary: 217 91% 60%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 240 5% 96%;
+  --muted-foreground: 240 4% 46%;
+  --accent: 25 95% 53%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 240 6% 90%;
+  --input: 240 6% 90%;
+  --ring: 263 70% 50%;
+  --radius: 1rem;
+
+  /* Gradientes */
+  --gradient-primary: linear-gradient(135deg, hsl(263 70% 50%), hsl(217 91% 60%));
+  --gradient-hero: linear-gradient(180deg, hsl(0 0% 100%), hsl(263 70% 95%));
+  --gradient-accent: linear-gradient(135deg, hsl(25 95% 53%), hsl(0 84% 60%));
+  
+  /* Sombras */
+  --shadow-glow: 0 0 40px hsl(263 70% 65% / 0.4);
+  --shadow-card: 0 10px 30px -10px hsl(240 10% 3.9% / 0.1);
+}
+
+/* Tema escuro */
+.dark {
+  --background: 240 10% 3.9%;
+  --foreground: 0 0% 98%;
+  --card: 240 10% 7%;
+  --card-foreground: 0 0% 98%;
+  --muted: 240 6% 15%;
+  --muted-foreground: 240 5% 65%;
+  --border: 240 6% 20%;
+  --input: 240 6% 20%;
+  --gradient-hero: linear-gradient(180deg, hsl(240 10% 3.9%), hsl(263 70% 20%));
+  --shadow-glow: 0 0 40px hsl(263 70% 65% / 0.3);
+  --shadow-card: 0 10px 30px -10px hsl(0 0% 0% / 0.5);
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.text-gradient {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.bg-muted {
+  background-color: hsl(var(--muted) / 0.3);
+}
+
+/* Tela de Boas-Vindas */
+.welcome-card {
+  background: linear-gradient(135deg, hsl(var(--card)) 0%, hsl(var(--primary) / 0.05) 100%);
+  border: 2px solid hsl(var(--primary) / 0.2);
+}
+
+.welcome-icon {
+  color: hsl(var(--primary));
+}
+
+/* Cards de Emoção */
+.emotion-card {
+  height: 100%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid hsl(var(--border));
+  border-radius: var(--radius);
+  background-color: hsl(var(--card));
+  color: hsl(var(--card-foreground));
+  animation: fade-in-up 0.5s ease-out;
+}
+
+.emotion-card:hover {
+  transform: translateY(-5px);
+  border-color: hsl(var(--primary) / 0.5);
+  box-shadow: 0 10px 30px -10px hsl(var(--primary) / 0.3);
+}
+
+.emotion-card.active {
+  border-color: hsl(var(--primary));
+  background: linear-gradient(135deg, hsl(var(--card)) 0%, hsl(var(--primary) / 0.05) 100%);
+}
+
+.emotion-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.emotion-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: hsl(var(--card-foreground));
+}
+
+.emotion-description {
+  font-size: 0.875rem;
+  color: hsl(var(--muted-foreground));
+  margin-bottom: 1rem;
+}
+
+.triggers-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: hsl(var(--card-foreground));
+}
+
+.triggers-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.triggers-list li {
+  font-size: 0.8rem;
+  color: hsl(var(--muted-foreground));
+  padding: 0.25rem 0;
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.triggers-list li:last-child {
+  border-bottom: none;
+}
+
+/* Sugestões */
+.suggestion-card {
+  background-color: hsl(var(--muted) / 0.5);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  border-left: 4px solid hsl(var(--primary));
+  height: 100%;
+}
+
+.suggestion-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.suggestion-icon {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: hsl(var(--primary));
+}
+
+.suggestion-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: hsl(var(--card-foreground));
+}
+
+.suggestion-description {
+  font-size: 0.875rem;
+  color: hsl(var(--muted-foreground));
+}
+
+/* Cards */
+.card {
+  background-color: hsl(var(--card));
+  border-color: hsl(var(--border));
+  color: hsl(var(--card-foreground));
+  border-radius: var(--radius);
+}
+
+.card-header {
+  background-color: transparent;
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.bg-primary {
+  background: var(--gradient-primary) !important;
+  border: none;
+}
+
+/* Form Sections */
+.form-section {
+  padding-bottom: 2rem;
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.form-section:last-of-type {
+  border-bottom: none;
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-icon {
+  font-size: 2rem;
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: hsl(var(--primary));
+}
+
+.section-description {
+  font-size: 0.9rem;
+  color: hsl(var(--muted-foreground));
+  margin: 0;
+}
+
+/* Form Elements */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-label {
+  font-weight: 500;
+  color: hsl(var(--foreground));
+  margin-bottom: 0.5rem;
+}
+
+.form-control, .form-select {
+  background-color: hsl(var(--card));
+  border-color: hsl(var(--border));
+  color: hsl(var(--foreground));
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: hsl(var(--card));
+  border-color: hsl(var(--primary));
+  color: hsl(var(--foreground));
+  box-shadow: 0 0 0 3px hsl(var(--primary) / 0.1);
+}
+
+.form-check-input:checked {
+  background-color: hsl(var(--primary));
+  border-color: hsl(var(--primary));
+}
+
+/* Sliders */
+.slider-container {
+  margin-bottom: 1.5rem;
+}
+
+.slider-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.slider-value {
+  font-weight: 600;
+  color: hsl(var(--primary));
+}
+
+.slider {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  background: hsl(var(--muted));
+  outline: none;
+  -webkit-appearance: none;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: hsl(var(--primary));
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.slider::-webkit-slider-thumb:hover {
+  background: hsl(var(--primary) / 0.8);
+  transform: scale(1.1);
+}
+
+/* Form Actions */
+.form-actions {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid hsl(var(--border));
+}
+
+/* Buttons */
+.btn {
+  border-radius: var(--radius);
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--gradient-primary);
+  border: none;
+  color: white;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  background: var(--gradient-primary);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.btn-outline-primary {
+  border-color: hsl(var(--primary));
+  color: hsl(var(--primary));
+}
+
+.btn-outline-primary:hover {
+  background-color: hsl(var(--primary));
+  border-color: hsl(var(--primary));
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Animações */
+@keyframes fade-in-up {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .section-icon {
+    margin: 0 auto;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .btn {
+    width: 100%;
+  }
+}
