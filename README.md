@@ -1,18 +1,24 @@
-# Nome do projeto
+# Portal Mamãe
 
-Escreva um ou dois parágrafo resumindo o objetivo do seu projeto.
+O atraso no atendimento à saúde pública para gestantes é uma realidade em muitas regiões. Esse atraso pode gerar sérias consequências, como aumento do risco de complicações na gestação, partos de risco e até mortalidade materna e infantil. As causas envolvem desde a dificuldade de acesso a informações e agendamentos até a sobrecarga do sistema de saúde.
+
+A ideia é desenvolver um software especializado no acompanhamento  de gestantes no sistema público de saúde, com o objetivo de reduzir atrasos no atendimento e otimizar o fluxo de informações entre pacientes, unidades de saúde e profissionais.
 
 ## Alunos integrantes da equipe
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+* Rafael Galileu Thales Oliveira
+* Vinícius Matos Oliveira
+* Emanuelly Oliveira Arruda Cabral
+* Davi Hermidas Lage Brandão
+* Bernardo Caetano Rocha de Lima
+* Victor Gabriel Soares Ananias
+* Pedro Henrique Dias Pereira
 
 ## Professores responsáveis
 
-* Nome completo do professor 1
-* Nome completo do professor 2
+* Michelle Hanne Soares de Andrade
+* Lucca Soares de Paiva Lacerda
+* Daniel Machado Osório Pereira
 
 
 

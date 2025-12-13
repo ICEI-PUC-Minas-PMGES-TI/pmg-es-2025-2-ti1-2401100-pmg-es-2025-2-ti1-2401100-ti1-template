@@ -1,14 +1,20 @@
 # Introdução
-
+.
 Informações básicas do projeto.
 
-* **Projeto:** [NOME DO PROJETO]
-* **Repositório GitHub:** [LINK PARA O REPOSITÓRIO NO GITHUB]
+* **Projeto:** Portal Mamãe
+
+* **Repositório GitHub:** https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-2-ti1-2401100-portalmamae.git
+
 * **Membros da equipe:**
 
-  * [Fulano](https://github.com/fulano) ⚠️ EXEMPLO ⚠️
-  * [Beltrano](https://github.com/beltrano) ⚠️ EXEMPLO ⚠️
-  * [Cicrano](https://github.com/cicrano) ⚠️ EXEMPLO ⚠️
+  * [Rafael Galileu Thales Oliveira](https://github.com/RafaelGalileu)
+  * [Vinícius Matos Oliveira](https://github.com/vnmatos)
+  * [Emanuelly Oliveira Arruda Cabral](https://github.com/Manu-Olliver)
+  * [Davi Hermidas Lage Brandão](https://github.com/hermidas-wadac)
+  * [Bernardo Caetano Rocha de Lima](https://github.com/beltrano) ⚠️ EXEMPLO ⚠️
+  * [Victor Gabriel Soares Ananias](https://github.com/cicrano) ⚠️ EXEMPLO ⚠️
+  * [Pedro Henrique Dias Pereira](https://github.com/cicrano) ⚠️ EXEMPLO ⚠️
 
 A documentação do projeto é estruturada da seguinte forma:
 
@@ -20,98 +26,105 @@ A documentação do projeto é estruturada da seguinte forma:
 6. Solução
 7. Referências Bibliográficas
 
-✅ [Documentação de Design Thinking (MIRO)](files/processo-dt.pdf)
+✅ [Documentação de Design Thinking (MIRO)](/docs/files/DocumentaçãodeDesignThinking.pdf)
 
 # Contexto
 
-Detalhes sobre o espaço de problema, os objetivos do projeto, sua justificativa e público-alvo.
+O pré-natal é uma das etapas mais importantes da saúde pública, crucial para garantir a saúde da gestante e do bebê. No entanto, o sistema público de saúde em muitas regiões enfrenta desafios significativos que levam a atrasos no atendimento, dificultando o acesso e a continuidade do cuidado. Tais atrasos podem gerar consequências graves, como o aumento do risco de complicações na gestação, partos de risco e, tragicamente, mortalidade materna e infantil. As causas variam desde a dificuldade da gestante em obter informações e agendar consultas até a sobrecarga crônica das unidades de saúde.
 
 ## Problema
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+O principal problema que o Portal Mamãe busca resolver é a fragmentação e lentidão do acesso ao pré-natal na saúde pública. A dificuldade em agendar a primeira consulta, a necessidade de deslocamento para obter resultados de exames e a falta de um prontuário eletrônico unificado resultam em:
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Nesse momento você deve apresentar o problema que a sua aplicação deve resolver. No entanto, não é a hora de comentar sobre a aplicação. Descreva também o contexto em que essa aplicação será usada, se houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de fato existir, pois ainda não é a hora de apresentar requisitos detalhados ou projetos.
->
-> **Orientações**:
->
-> - [Objetivos, Problema de pesquisa e Justificativa](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
-> - [Matriz Certezas, Suposições e Dúvidas](https://medium.com/educa%C3%A7%C3%A3o-fora-da-caixa/matriz-certezas-suposi%C3%A7%C3%B5es-e-d%C3%BAvidas-fa2263633655)
-> - [Brainstorming](https://www.euax.com.br/2018/09/brainstorming/)
+  * **Atraso na Detecção de Risco:** A falta de acesso rápido ao histórico e aos resultados de exames pela equipe médica compromete a identificação precoce de gestações de alto risco.
+
+  * **Desperdício de Tempo e Sobrecarga:** Pacientes perdem tempo com deslocamentos desnecessários e os médicos enfrentam burocracia para organizar agendamentos e acessar informações.
+
+  * **Falta de Personalização e Confiança:** A gestante não tem garantia de atendimento em locais próximos ou informações prévias sobre o profissional, afetando a segurança e confiança na consulta.
+
 
 ## Objetivos
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+A finalidade do Portal Mamãe é ser um software especializado no acompanhamento de gestantes no sistema público de saúde.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Aqui você deve descrever os objetivos do trabalho indicando que o objetivo geral é desenvolver um software para solucionar o problema apresentado acima. Apresente também alguns (pelo menos 2) objetivos específicos dependendo de onde você vai querer concentrar a sua prática investigativa, ou como você vai aprofundar no seu trabalho.
->
-> **Orientações**:
->
-> - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
+Nesse contexto, os objetivos específicos são:
+
+  * **Reduzir Atrasos no Atendimento:** Permitir que a gestante agende consultas e exames (como ultrassom) de forma rápida e online, com indicação de unidades de saúde próximas.
+
+  * **Otimizar o Fluxo de Informações:** Criar um Prontuário Eletrônico que centralize resultados de exames e histórico para acesso imediato por gestantes e médicos.
+
+  * **Garantir Atendimento Personalizado e Seguro:** Disponibilizar informações sobre profissionais e condições de saúde prévias, permitindo que o médico ofereça atenção personalizada e melhore a fluidez das operações.
+
+  * **Aumentar a Adesão ao Pré-Natal:** Enviar alertas e lembretes de consultas marcadas para o médico e para a gestante e estabelecer um canal de comunicação direta.
+
 
 ## Justificativa
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+O desenvolvimento do Portal Mamãe é justificado pela necessidade urgente de modernizar o acesso ao pré-natal e mitigar o risco de mortalidade materna e infantil, um grave problema de saúde pública.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
->
-> O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estatísticos, que podem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pelo grupo.
->
-> **Orientações**:
->
-> - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+Acreditamos que a tecnologia pode quebrar as barreiras de acesso e informação que hoje tornam o acompanhamento das gestantes ineficiente. Ao oferecer um sistema que:
+
+  * **Centraliza a Informação:** Garante que o médico tenha conhecimento prévio da situação geral.
+
+  * **Reduz Burocracia:** Permite que o médico se concentre na qualidade e na segurança do atendimento.
+
+  * **Empodera a Paciente:** Oferece praticidade para agendar e ver resultados de exames rapidamente.
+
 
 ## Público-Alvo
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+O Portal Mamãe é voltado principalmente para dois públicos essenciais dentro do sistema de saúde pública:
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Descreva o mercado para o qual a solução está sendo desenvolvida, detalhando um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, relações hierárquicas, etc. Adicione informações sobre o público-alvo por meio de uma descrição textual ou por meio do mapa de stakeholders, ou como o grupo achar mais conveniente.
->
-> **Orientações**:
->
-> - [Público-alvo: o que é, tipos, como definir seu público e exemplos](https://klickpages.com.br/blog/publico-alvo-o-que-e/)
-> - [Qual a diferença entre público-alvo e persona?](https://rockcontent.com/blog/diferenca-publico-alvo-e-persona/)
+  1. **As Gestantes (Usuárias Finais):** Este é o público mais abrangente, buscando facilidade no acesso a informações, agendamentos práticos e a segurança de ter seu histórico de saúde acessível. Elas utilizarão o sistema para agendar consultas, receber resultados e se comunicar com a equipe.
+
+  2. **Os Profissionais de Saúde (Médicos, Enfermeiros, Unidades de Saúde):** Inclui médicos obstetras e outros profissionais envolvidos no pré-natal. Eles utilizarão a plataforma para visualizar e organizar agendamentos, acessar prontuários e exames anteriores, e gerenciar a comunicação com as pacientes para um atendimento mais humanizado e eficiente.
+
+Ambos os grupos se beneficiam, pois o sistema promove uma comunicação clara, otimiza o fluxo de trabalho do profissional e, o mais importante, eleva a qualidade e a segurança do atendimento prestado à gestante.
+
 
 # Product Discovery
 
 ## Etapa de Entendimento
 
-**✳️✳️✳️ APRESENTE OS ARTEFATOS DA ETAPA  ✳️✳️✳️**
+Nessa etapa, vamos trabalhar com a metodologia de Design Thinking para compreender com maior profundidade o problema a ser tratado. Nesse processo, vamos elaborar:
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Nessa etapa, vamos trabalhar com a metdologia de Design Thinking para compreender com maior profundidade o problema a ser tratado. Nesse processo, vamos elaborar:
->
-> * **Matriz CSD**: também conhecida por Matriz de Alinhamento, é uma ferramenta utilizada no Design Thinking para organizar informações e facilitar o processo de tomada de decisão e solução de problemas;
-> * **Mapa de stakeholders**: ferramenta que nos permite compreender o grupo de pessoas e entidades que devemos estudar e conversar para entender mais sobre o problema
-> * **Entrevistas qualitativas**: série de entrevistas qualitativas para validar suposições e solucionar as dúvidas com as principais pessoas envolvidas;
-> * **Highlights de pesquisa**: um compilado do levantamento realizado por meio das entrevistas.
+* **Matriz CSD**: também conhecida por Matriz de Alinhamento, é uma ferramenta utilizada no Design Thinking para organizar informações e facilitar o processo de tomada de decisão e solução de problemas;
+
+![MatrizCSD](/docs/images/MatrizCSD.png)
+
+* **Mapa de stakeholders**: ferramenta que nos permite compreender o grupo de pessoas e entidades que devemos estudar e conversar para entender mais sobre o problema;
+
+![MapaStakeholders](/docs/images/MapaStakeholders.png)
+
+* **Entrevistas qualitativas**: série de entrevistas qualitativas para validar suposições e solucionar as dúvidas com as principais pessoas envolvidas;
+
+![Entrevistas qualitativas](/docs/images/EntrevistaQualitativa.png)
+
+* **Highlights de pesquisa**: um compilado do levantamento realizado por meio das entrevistas.
+
+![Highlights de Pesquisa](/docs/images/HighlightsDePesquisa.png)
+
 
 ## Etapa de Definição
 
 ### Personas
 
-**✳️✳️✳️ APRESENTE OS DIAGRAMAS DE PERSONAS ✳️✳️✳️**
+| Persona 1 | Persona 2 |
+|---------- | -------- |
+| ![Persona1](/docs/images/Persona1.png) | ![Persona2](/docs/images/Persona2.png) |
 
-![Exemplo de proposta de valor](images/exemplo-persona.png)
+| Persona 3 | Persona 4 |
+|---------- | -------- |
+| ![Persona3](/docs/images/Persona3.png) | ![Persona4](/docs/images/Persona4.png) |
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Relacione as personas identificadas no seu projeto e os respectivos mapas de empatia. Lembre-se que você deve ser enumerar e descrever precisamente e de forma personalizada todos os principais envolvidos com a solução almeja.
->
-> **Orientações**:
->
-> - [Persona x Público-alvo](https://flammo.com.br/blog/persona-e-publico-alvo-qual-a-diferenca/)
-> - [O que é persona?](https://resultadosdigitais.com.br/blog/persona-o-que-e/)
-> - [Rock Content](https://rockcontent.com/blog/personas/)
-> - [Criar personas (Hotmart)](https://blog.hotmart.com/pt-br/como-criar-persona-negocio/)
+| Persona 5 | Persona 6 |
+|---------- | -------- |
+| ![Persona5](/docs/images/Persona5.png) | ![Persona6](/docs/images/Persona6.png) |
+
+| Persona 7 | 
+|---------- |
+| ![Persona7](/docs/images/Persona7.png) |
+
 
 # Product Design
 
@@ -123,29 +136,48 @@ Com base na análise das personas foram identificadas as seguintes histórias de
 
 | EU COMO...`PERSONA` | QUERO/PRECISO ...`FUNCIONALIDADE`        | PARA ...`MOTIVO/VALOR`               |
 | --------------------- | ------------------------------------------ | -------------------------------------- |
-| Usuário do sistema   | Registrar minhas tarefas ⚠️ EXEMPLO ⚠️ | Não esquecer de fazê-las             |
-| Administrador         | Alterar permissões ⚠️ EXEMPLO ⚠️      | Permitir que possam administrar contas |
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Apresente aqui as histórias de usuário que são relevantes para o projeto de sua solução. As Histórias de Usuário consistem em uma ferramenta poderosa para a compreensão das necessidades de cada persona. Se possível, agrupe as histórias de usuário por contexto, para facilitar consultas recorrentes à essa parte do documento.
->
-> **Orientações**:
->
-> - [Histórias de usuários com exemplos e template](https://www.atlassian.com/br/agile/project-management/user-stories)
-> - [Como escrever boas histórias de usuário (User Stories)](https://medium.com/vertice/como-escrever-boas-users-stories-hist%C3%B3rias-de-usu%C3%A1rios-b29c75043fac)
+| Usuário: Gestante   | Agendar consultas presenciais sem sair de casa.  | Não preciso me deslocar e é mais prático.             |
+| Usuário: Gestante         | Receber resultados de exames online.       | Não preciso me deslocar e tenho acesso aos resultados, mais rápido. |
+| Usuário: Gestante   | atendimento em locais próximos a mim.  | Otimizar tempo da consulta.             |
+| Usuário: Gestante   | Ter conhecimento e escolha do médico(a) que irá me atender.   | Segurança e confiança na consulta.             |
+| Usuário: Gestante   | atendimento em locais próximos a mim.  | Otimizar tempo da consulta.             |
+| Usuário: Gestante   | Marcar meu exame de ultrassom rapidamente.  | Preciso avaliar a posição do meu bebê antes do parto.           |
+| Usuário: Médico obstetra   | Atenção personalizada no atendimento.   | Qualidade e segurança no atendimento.            |
+|Usuário: Médico obstetra|Acessar uma plataforma simples para organizar agendamentos.|Reduzir burocracia e evitar sobrecarga de pacientes.|
+|Usuário: Médico obstetra|Receber alertas de consultas e ter comunicação rápida com as pacientes.|Garantir atendimento eficiente e humanizado.|
+|Usuário: Médico obstetra|Ter acesso fácil a informações prévias de saúde e preferências.|Melhorar a fluidez e a segurança do atendimento.|
+|Usuário: Médico obstetra|Visualizar o histórico de exames anteriores das pacientes.|Ter conhecimento prévio e acelerar o atendimento.|
 
 ## Proposta de Valor
 
-**✳️✳️✳️ APRESENTE O DIAGRAMA DA PROPOSTA DE VALOR PARA CADA PERSONA ✳️✳️✳️**
+##### Proposta de valor para Persona William
 
-##### Proposta de valor para Persona XPTO ⚠️ EXEMPLO ⚠️
+![Proposta de valor 1](/docs/images/Proposta1.png)
 
-![Exemplo de proposta de valor](images/exemplo-proposta-valor.png)
+##### Proposta de valor para Persona Rayssa 
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> O mapa da proposta de valor é uma ferramenta que nos ajuda a definir qual tipo de produto ou serviço melhor atende às personas definidas anteriormente.
+![Proposta de valor 2](/docs/images/Proposta2.png)
+
+##### Proposta de valor para Persona Ricardo 
+
+![Proposta de valor 3](/docs/images/Proposta3.png)
+
+##### Proposta de valor para Persona Adriana
+
+![Proposta de valor 4](/docs/images/Proposta4.png)
+
+##### Proposta de valor para Persona Ana Cláudia
+
+![Proposta de valor 5](/docs/images/Proposta5.png)
+
+##### Proposta de valor para Persona Ana Oliveira
+
+![Proposta de valor 6](/docs/images/Proposta6.png)
+
+##### Proposta de valor para Persona Rafael Martins
+
+![Proposta de valor 7](/docs/images/Proposta7.png)
+
 
 ## Requisitos
 
@@ -155,84 +187,150 @@ As tabelas que se seguem apresentam os requisitos funcionais e não funcionais q
 
 | ID     | Descrição do Requisito                                   | Prioridade |
 | ------ | ---------------------------------------------------------- | ---------- |
-| RF-001 | Permitir que o usuário cadastre tarefas ⚠️ EXEMPLO ⚠️ | ALTA       |
-| RF-002 | Emitir um relatório de tarefas no mês ⚠️ EXEMPLO ⚠️ | MÉDIA     |
+| RF-001 | O sistema deve mostrar horários e profissionais disponíveis para agendar consultas.  | ALTA       |
+| RF-002 | O sistema deve mostrar resultados de exames. | ALTA     |
+| RF-003 | O sistema deve mostrar locais de atendimento próximos ao usuário. | ALTA     |
+| RF-004 | O sistema deve permitir que o médico acesse os exames anteriores da paciente. | MÉDIA     |
+| RF-005 | O sistema deve permitir que o médico visualize e organize os agendamentos das suas pacientes. | MÉDIA     |
+| RF-006 | O sistema deve enviar alertas sobre consultas marcadas para o médico e a gestante.  | BAIXA     |
+| RF-007 | O sistema deve ter um canal de comunicação para a gestante e o médico.  | BAIXA     |
+| RF-008 | O sistema deve mostrar os cuidados que a gestante precisa antes, durante e após a gestação.  | MÉDIA     |
+| RF-009 | O sistema deve conter páginas para informar a gestante sobre os procesos de gestação.   | BAIXA     |
 
 ### Requisitos não Funcionais
 
 | ID      | Descrição do Requisito                                                              | Prioridade |
 | ------- | ------------------------------------------------------------------------------------- | ---------- |
-| RNF-001 | O sistema deve ser responsivo para rodar em um dispositivos móvel ⚠️ EXEMPLO ⚠️ | MÉDIA     |
-| RNF-002 | Deve processar requisições do usuário em no máximo 3s ⚠️ EXEMPLO ⚠️          | BAIXA      |
+| RNF-001 | O sistema deverá estar disponível 7 dias por semana, 24 horas por dia. | ALTA     |
+| RNF-002 | O desenvolvimento deverá usar HTML, CSS e Javascript.          | BAIXA      |
+| RNF-003 | O site deve ser publicado em um ambiente acessível publicamente na internet.  | ALTA     |
+| RNF-004 | O site não deverá ter nenhum custo para os usuários.         | ALTA      |
+| RNF-005 | O sistema deve possuir um login com usuário e senha para cada usuário. | ALTA     |
+| RNF-006 | O sistema deve ser seguro e proteger a privacidade dos dados das gestantes.          | ALTA      |
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Os requisitos de um projeto são classificados em dois grupos:
->
-> - [Requisitos Funcionais (RF)](https://pt.wikipedia.org/wiki/Requisito_funcional):
->   correspondem a uma funcionalidade que deve estar presente na plataforma (ex: cadastro de usuário).
-> - [Requisitos Não Funcionais (RNF)](https://pt.wikipedia.org/wiki/Requisito_n%C3%A3o_funcional):
->   correspondem a uma característica técnica, seja de usabilidade, desempenho, confiabilidade, segurança ou outro (ex: suporte a dispositivos iOS e Android).
->
-> Lembre-se que cada requisito deve corresponder à uma e somente uma característica alvo da sua solução. Além disso, certifique-se de que todos os aspectos capturados nas Histórias de Usuário foram cobertos.
->
-> **Orientações**:
->
-> - [O que são Requisitos Funcionais e Requisitos Não Funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
-> - [O que são requisitos funcionais e requisitos não funcionais?](https://analisederequisitos.com.br/requisitos-funcionais-e-requisitos-nao-funcionais-o-que-sao/)
 
 ## Projeto de Interface
 
 Artefatos relacionados com a interface e a interacão do usuário na proposta de solução.
 
-### Wireframes
+### Protótipos de Tela
 
 Estes são os protótipos de telas do sistema.
 
-**✳️✳️✳️ COLOQUE AQUI OS PROTÓTIPOS DE TELAS COM TÍTULO E DESCRIÇÃO ✳️✳️✳️**
+##### Home-Page
 
-##### TELA XPTO ⚠️ EXEMPLO ⚠️
+Tela inicial do sistema. Apresentação da plataforma com seções para conferir Unidades próximas, informações sobre Saúde da gestação, Alimentação e Vacinação
 
-Descrição para a tela XPTO
+![Home-Page](/docs/images/HomePage0001.jpg)
 
-![Exemplo de wireframe](images/exemplo-wireframe.png)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Wireframes são protótipos das telas da aplicação usados em design de interface para sugerir a estrutura de um site web e seu relacionamentos entre suas páginas. Um wireframe web é uma ilustração semelhante ao layout de elementos fundamentais na interface.
->
-> **Orientações**:
->
-> - [Ferramentas de Wireframes](https://rockcontent.com/blog/wireframes/)
-> - [Figma](https://www.figma.com/)
-> - [Adobe XD](https://www.adobe.com/br/products/xd.html#scroll)
-> - [MarvelApp](https://marvelapp.com/developers/documentation/tutorials/)
+##### Tela de Login (Gestante)
+
+Tela de acesso para a gestante.
+
+![Tela de Login (Gestante)](/docs/images/TeladeLogin(Gestante).jpg)
+
+
+##### Tela de Login (Prestador de Serviço)
+
+Tela de acesso para o Prestador de Serviços.
+
+![Tela de Login (Prestador de Serviço)](/docs/images/TeladeLogin(PrestadordeServiço).jpg)
+
+
+##### Tela de Cadastro (Gestante)
+
+Formulário para cadastro inicial da gestante.
+
+![Tela de Cadastro (Gestante)](/docs/images/TeladeCadastro(Gestante).jpg)
+
+
+##### Portal da Gestante (Perfil)
+
+Tela de informações do perfil da gestante.
+
+![Portal da Gestante (Perfil)](/docs/images/PortaldaGestante(Perfil).jpg)
+
+
+##### Tela de Busca de Serviços/Profissional
+
+Formulário para encontrar serviços ou médicos. Permite filtrar por localização, Tipo de Serviço e Especialidade.
+
+![Tela de Busca de Serviços/Profissional](/docs/images/TeladeBuscadeServiçosProfissional.jpg)
+
+
+##### Portal do Prestador de Serviços (Perfil)
+
+Tela de perfil e acesso para o Prestador de Serviços.    
+
+![Portal do Prestador de Serviços (Perfil)](/docs/images/PortaldoPrestador(Perfil).jpg)
+
+
+##### Tela de Informações Médicas e Resultados de Exames
+
+Mostra o Quadro médico e Resultados de exames com links para download de arquivos
+
+![Tela de Informações Médicas e Resultados de Exames](/docs/images/TeladeInformaçõesMédicaseResultadosdeExames.jpg)
+
+
+##### Prontuário e Informações
+
+Tela de preenchimento e visualização do prontuário médico detalhado do paciente.
+
+![Prontuário e Informações](/docs/images/ProntuárioeInformação.jpg)
+
+
+##### Tela de Consultas e Exames Agendados para a Gestante
+
+Exibe a lista de Consultas e Exames agendados junto com um calendário com os dias marcados. Possui um botão "AGENDE AQUI!" para marcar novos compromissos.
+
+![Tela de Consultas e Exames Agendados para a Gestante](/docs/images/TeladeConsultaseExamesAgendadosparaaGestante.jpg)
+
+
+##### Agenda do prestador de serviço
+
+Agenda do Prestador de Serviço. Exibe a lista de consultas e/ou procedimentos agendados de seus pacientes,  junto com um calendário com os dias marcados.
+
+![Agenda do prestador de serviço](/docs/images/AgendadoPrestadordeServiço.jpg)
+
+
+##### Busca de Prontuários
+
+Tela de acesso exclusiva do prestador de serviços para localizar prontuários de pacientes.
+
+![Busca de Prontuários](/docs/images/BuscadeProntuários.jpg)
+
+
+##### Duvidas e Curiosidades (Gestação)
+
+Conteúdo informativo detalhado sobre a gravidez, dividido por trimestres.
+
+![Duvidas e Curiosidades (Gestação)](/docs/images/DuvidaseCuriosidades(Gestação).jpg)
+
+
+##### Duvidas e Curiosidades (Alimentação)
+
+Conteúdo informativo sobre nutrição na gravidez
+
+![Duvidas e Curiosidades (Alimentação)](/docs/images/DuvidaseCuriosidades(Alimentação).jpg)
+
+
+##### Tela do Calendário Nacional de Vacinação
+
+Conteúdo informativo sobre o Calendário Nacional de Vacinação. Apresenta a tabela de vacinas essenciais para a gestante e o bebê, separadas por faixa etária
+
+![Tela do Calendário Nacional de Vacinação](/docs/images/TeladoCalendárioNacionaldeVacinação.jpg)
+
 
 ### User Flow
 
-**✳️✳️✳️ COLOQUE AQUI O DIAGRAMA DE FLUXO DE TELAS ✳️✳️✳️**
+[User Flow](/docs/files/UserFlow.pdf)
 
-![Exemplo de fluxo de telas](images/exemplo-userflow.png)
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Fluxo de usuário (User Flow) é uma técnica que permite ao desenvolvedor mapear todo fluxo de telas do site ou app. Essa técnica funciona para alinhar os caminhos e as possíveis ações que o usuário pode fazer junto com os membros de sua equipe.
->
-> **Orientações**:
->
-> - [User Flow: O Quê É e Como Fazer?](https://medium.com/7bits/fluxo-de-usu%C3%A1rio-user-flow-o-que-%C3%A9-como-fazer-79d965872534)
-> - [User Flow vs Site Maps](http://designr.com.br/sitemap-e-user-flow-quais-as-diferencas-e-quando-usar-cada-um/)
-> - [Top 25 User Flow Tools &amp; Templates for Smooth](https://www.mockplus.com/blog/post/user-flow-tools)
 
 ### Protótipo Interativo
 
-**✳️✳️✳️ COLOQUE AQUI UM IFRAME COM SEU PROTÓTIPO INTERATIVO ✳️✳️✳️**
+✅ [Protótipo Interativo (Figma)](https://www.figma.com/proto/9wZgUTGYPeOOI9tLe7QeH7/Untitled?node-id=0-1&t=QuG27JWyXK3J16Hv-1)
 
-✅ [Protótipo Interativo (MarvelApp)](https://marvelapp.com/prototype/4hd6091?emb=1&iosapp=false&frameless=false)  ⚠️ EXEMPLO ⚠️
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Um protótipo interativo apresenta o projeto de interfaces e permite ao usuário navegar pelas funcionalidades como se estivesse lidando com o software pronto. Utilize as mesmas ferramentas de construção de wireframes para montagem do seu protótipo interativo. Inclua o link para o protótipo interativo do projeto.
 
 # Metodologia
 
@@ -244,10 +342,10 @@ Relação de ferramentas empregadas pelo grupo durante o projeto.
 
 | Ambiente                    | Plataforma | Link de acesso                                     |
 | --------------------------- | ---------- | -------------------------------------------------- |
-| Processo de Design Thinking | Miro       | https://miro.com/XXXXXXX ⚠️ EXEMPLO ⚠️        |
-| Repositório de código     | GitHub     | https://github.com/XXXXXXX ⚠️ EXEMPLO ⚠️      |
+| Processo de Design Thinking | Miro       | https://miro.com/app/board/uXjVJSvRF1c=/    |
+| Repositório de código     | GitHub     | https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-2-ti1-2401100-portalmamae.git  |
 | Hospedagem do site          | Render     | https://site.render.com/XXXXXXX ⚠️ EXEMPLO ⚠️ |
-| Protótipo Interativo       | MarvelApp  | https://marvelapp.com/XXXXXXX ⚠️ EXEMPLO ⚠️   |
+| Protótipo Interativo | Figma  | https://www.figma.com/proto/9wZgUTGYPeOOI9tLe7QeH7/Untitled?node-id=0-1&t=QuG27JWyXK3J16Hv-1   |
 |                             |            |                                                    |
 
 > ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
