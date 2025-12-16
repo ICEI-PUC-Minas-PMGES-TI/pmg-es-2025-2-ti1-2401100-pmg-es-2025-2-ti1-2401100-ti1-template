@@ -2,13 +2,18 @@
 
 Informações básicas do projeto.
 
-* **Projeto:** [NOME DO PROJETO]
-* **Repositório GitHub:** [LINK PARA O REPOSITÓRIO NO GITHUB]
+* **Projeto:** ZooPet
+* **Repositório GitHub:** https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-2-ti1-2401100-excessoanimais.git
+
 * **Membros da equipe:**
 
-  * [Fulano](https://github.com/fulano) ⚠️ EXEMPLO ⚠️
-  * [Beltrano](https://github.com/beltrano) ⚠️ EXEMPLO ⚠️
-  * [Cicrano](https://github.com/cicrano) ⚠️ EXEMPLO ⚠️
+  * [Ana Júlia de Sena Oliveira](https://github.com/Ana-Sena)
+  * [Daniel Aguiar Pacheco](https://github.com/beltrano)
+  * [Douglas Marçal de Freitas](https://github.com/douglasFreitas18)
+  * [Pedro Henrique Maia](https://github.com/pedrohomaia)
+  * [Pedro Pinho](https://github.com/p1nho0)
+  * [Renata Neves](https://github.com/renataneves-hub)
+  
 
 A documentação do projeto é estruturada da seguinte forma:
 
@@ -20,98 +25,75 @@ A documentação do projeto é estruturada da seguinte forma:
 6. Solução
 7. Referências Bibliográficas
 
-✅ [Documentação de Design Thinking (MIRO)](files/processo-dt.pdf)
+✅ [Documentação de Design Thinking (MIRO)](https://miro.com/app/live-embed/uXjVJSvRFpQ=/?embedMode=view_only_without_ui&moveToViewport=-1549%2C-1179%2C7835%2C3667&embedId=453530841408)
 
 # Contexto
 
-Detalhes sobre o espaço de problema, os objetivos do projeto, sua justificativa e público-alvo.
+O número de animais em situação de rua cresce a cada ano no Brasil, tornando-se uma preocupação tanto para a sociedade quanto para os órgãos públicos responsáveis pela saúde e bem-estar animal. Cães e gatos abandonados representam um desafio social, ambiental e de saúde pública, já que podem ser vetores de doenças, causar acidentes e impactar diretamente a qualidade de vida da população.
+
+Os centros de controle de zoonoses, ONGs e protetores independentes desempenham papel essencial nesse cenário, atuando no resgate, tratamento, castração, vacinação e, por fim, na busca por lares responsáveis para esses animais. No entanto, a falta de integração entre a população e os órgãos competentes torna o processo lento e pouco eficiente. Muitas vezes, as denúncias ocorrem de forma descentralizada — por redes sociais, telefonemas ou contatos informais — dificultando o acompanhamento e a transparência no processo.
 
 ## Problema
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+O processo atual para denunciar e resgatar animais de rua é notoriamente fragmentado e pouco acessível, sofrendo pela falta de uma plataforma unificada que conecte de forma eficiente os cidadãos aos centros de zoonoses. Essa desorganização gera grandes dificuldades operacionais, como a falta de padrão no registro das ocorrências e a carência de um canal oficial e fácil para a população comunicar os casos.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Nesse momento você deve apresentar o problema que a sua aplicação deve resolver. No entanto, não é a hora de comentar sobre a aplicação. Descreva também o contexto em que essa aplicação será usada, se houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de fato existir, pois ainda não é a hora de apresentar requisitos detalhados ou projetos.
->
-> **Orientações**:
->
-> - [Objetivos, Problema de pesquisa e Justificativa](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
-> - [Matriz Certezas, Suposições e Dúvidas](https://medium.com/educa%C3%A7%C3%A3o-fora-da-caixa/matriz-certezas-suposi%C3%A7%C3%B5es-e-d%C3%BAvidas-fa2263633655)
-> - [Brainstorming](https://www.euax.com.br/2018/09/brainstorming/)
+Além disso, a ausência de um sistema integrado compromete a capacidade de monitorar os animais resgatados e para onde eles vão, e ainda causa baixa visibilidade para o processo de adoção, o que limita bastante as chances dos animais encontrarem um novo lar. Em última análise, todo esse cenário contribui diretamente para o excesso de animais nas ruas e reduz a efetividade das ações de controle populacional e de promoção da guarda responsável.
 
 ## Objetivos
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+O objetivo geral deste projeto é desenvolver uma plataforma web que centralize o processo de denúncia, resgate, acolhimento e adoção de animais em situação de rua, fortalecendo a atuação dos centros de controle de zoonoses e parceiros.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Aqui você deve descrever os objetivos do trabalho indicando que o objetivo geral é desenvolver um software para solucionar o problema apresentado acima. Apresente também alguns (pelo menos 2) objetivos específicos dependendo de onde você vai querer concentrar a sua prática investigativa, ou como você vai aprofundar no seu trabalho.
->
-> **Orientações**:
->
-> - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
+Ainda, para atingir esse objetivo, o projeto focará em simplificar a vida da população e dos centros de zoonoses. Isso será feito facilitando o registro de casos com formulários simples e com a localização do animal, criando um canal oficial que liga a pessoa que denunciou ao órgão de resgate, para que tudo seja mais rápido. Além disso, a plataforma terá uma área para os centros de zoonoses cuidarem e acompanharem os animais que resgataram. Por fim, o projeto vai promover mais adoções através de uma vitrine digital onde as pessoas podem buscar o animal perfeito usando filtros como tamanho, idade e saúde.
 
 ## Justificativa
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+O excesso de animais de rua é um problema que impacta tanto o bem-estar dos próprios animais quanto a saúde pública e a segurança da população. Atualmente, a ausência de um sistema unificado para denúncias e acompanhamento de resgates dificulta a atuação eficiente dos órgãos de zoonoses, além de limitar a visibilidade dos animais disponíveis para adoção.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
->
-> O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estatísticos, que podem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pelo grupo.
->
-> **Orientações**:
->
-> - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+A criação de uma plataforma digital voltada especificamente para esse contexto se justifica pela necessidade de:
+
+- Organização e centralização das denúncias, evitando que casos se percam em canais informais.
+
+- Agilidade e transparência no processo de resgate, tratamento e destinação dos animais.
+
+- Fortalecimento das ações de adoção, ampliando as chances de cada animal encontrar um lar responsável.
+
+Dessa forma, o sistema proposto busca contribuir diretamente para a redução do número de animais abandonados, promovendo maior eficiência, segurança e responsabilidade social.
 
 ## Público-Alvo
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+A solução é voltada para dois grandes grupos de usuários:
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Descreva o mercado para o qual a solução está sendo desenvolvida, detalhando um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, relações hierárquicas, etc. Adicione informações sobre o público-alvo por meio de uma descrição textual ou por meio do mapa de stakeholders, ou como o grupo achar mais conveniente.
->
-> **Orientações**:
->
-> - [Público-alvo: o que é, tipos, como definir seu público e exemplos](https://klickpages.com.br/blog/publico-alvo-o-que-e/)
-> - [Qual a diferença entre público-alvo e persona?](https://rockcontent.com/blog/diferenca-publico-alvo-e-persona/)
+  1. População em geral – cidadãos que presenciam situações de abandono, maus-tratos ou animais perdidos, e que poderão utilizar a plataforma como canal oficial de denúncia.
+
+  2. Órgãos de zoonoses, ONGs e protetores independentes – entidades responsáveis pelo resgate, acolhimento, tratamento e adoção dos animais, que necessitam de ferramentas para organizar melhor suas ações.
+
+Além desses, também podem ser considerados adotantes em potencial, que terão acesso a uma área pública para conhecer os animais disponíveis e iniciar o processo de adoção.
+
+O público-alvo possui perfis variados em relação à tecnologia: desde cidadãos com uso básico de smartphones para registros rápidos até profissionais e gestores que utilizarão a plataforma em atividades administrativas. Essa diversidade reforça a importância de uma solução intuitiva, acessível e responsiva
 
 # Product Discovery
 
 ## Etapa de Entendimento
 
-**✳️✳️✳️ APRESENTE OS ARTEFATOS DA ETAPA  ✳️✳️✳️**
+> * **Matriz CSD**: ![Matriz_CSD](<images/Matriz CSD.jpg>)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Nessa etapa, vamos trabalhar com a metdologia de Design Thinking para compreender com maior profundidade o problema a ser tratado. Nesse processo, vamos elaborar:
->
-> * **Matriz CSD**: também conhecida por Matriz de Alinhamento, é uma ferramenta utilizada no Design Thinking para organizar informações e facilitar o processo de tomada de decisão e solução de problemas;
-> * **Mapa de stakeholders**: ferramenta que nos permite compreender o grupo de pessoas e entidades que devemos estudar e conversar para entender mais sobre o problema
-> * **Entrevistas qualitativas**: série de entrevistas qualitativas para validar suposições e solucionar as dúvidas com as principais pessoas envolvidas;
-> * **Highlights de pesquisa**: um compilado do levantamento realizado por meio das entrevistas.
+> * **Mapa de stakeholders**: ![Mapa_Stakeholders](<images/Mapa de stakeholders.jpg>)
+
+> * **Entrevistas qualitativas**: ![Entrevistas](<images/Entrevistas Qualitativas.jpg>)
+
+> * **Highlights de pesquisa**: ![Highlights_Pesquisa](<images/Highlights de pesquisa.jpg>)
 
 ## Etapa de Definição
 
 ### Personas
 
-**✳️✳️✳️ APRESENTE OS DIAGRAMAS DE PERSONAS ✳️✳️✳️**
+| Persona 1 | Persona 2 |
+| ------- | ------- |
+| ![Persona1](<images/Persona 1.jpg>) | ![Persona2](<images/Persona 2.jpg>) |
 
-![Exemplo de proposta de valor](images/exemplo-persona.png)
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Relacione as personas identificadas no seu projeto e os respectivos mapas de empatia. Lembre-se que você deve ser enumerar e descrever precisamente e de forma personalizada todos os principais envolvidos com a solução almeja.
->
-> **Orientações**:
->
-> - [Persona x Público-alvo](https://flammo.com.br/blog/persona-e-publico-alvo-qual-a-diferenca/)
-> - [O que é persona?](https://resultadosdigitais.com.br/blog/persona-o-que-e/)
-> - [Rock Content](https://rockcontent.com/blog/personas/)
-> - [Criar personas (Hotmart)](https://blog.hotmart.com/pt-br/como-criar-persona-negocio/)
+| Persona 3 | Persona 4 |
+| ------- | ------- |
+| ![Persona3](<images/Persona 3.png>) | |
 
 # Product Design
 
@@ -123,29 +105,24 @@ Com base na análise das personas foram identificadas as seguintes histórias de
 
 | EU COMO...`PERSONA` | QUERO/PRECISO ...`FUNCIONALIDADE`        | PARA ...`MOTIVO/VALOR`               |
 | --------------------- | ------------------------------------------ | -------------------------------------- |
-| Usuário do sistema   | Registrar minhas tarefas ⚠️ EXEMPLO ⚠️ | Não esquecer de fazê-las             |
-| Administrador         | Alterar permissões ⚠️ EXEMPLO ⚠️      | Permitir que possam administrar contas |
+| Usuário: Órgão Zoonoses      | Ter acesso à denúncias de animais abandonados | Conseguir resgatá-los de forma mais eficiente|
+| Usuário: Órgão Zoonoses      | Informação detalhada sobre o animal e o local de abandono | Resgate mais eficaz |
+| Usuário: Órgão Zoonoses      | Gerenciar status da denúncia | Facilitar acompanhamento do processo |
+| Usuário: Órgão Zoonoses      | Cadastrar animais aptos para adoção | Encontrar um novo lar para o animal |
+| Usuário: Órgão Zoonoses      | Adicionar fotos e informação de saúde e comportamento | Aumentar as chances de adoção |
+| Usuário: Denunciante         | Denunciar animais abandonados | Garantir que sejam resgtados |
+| Usuário: Denunciante         | Acessar um número de protocolo da denúncia | Acompanhar andamento da denúncia |
+| Usuário: Potencial adotante  | Buscar animais para adoção com filtros | Encontrar o mais compatível com minha rotina             |
+| Usuário: Potencial adotante  | Acesso à informações de saúde do animal | Me certificar de responsabilidades futuras           |
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Apresente aqui as histórias de usuário que são relevantes para o projeto de sua solução. As Histórias de Usuário consistem em uma ferramenta poderosa para a compreensão das necessidades de cada persona. Se possível, agrupe as histórias de usuário por contexto, para facilitar consultas recorrentes à essa parte do documento.
->
-> **Orientações**:
->
-> - [Histórias de usuários com exemplos e template](https://www.atlassian.com/br/agile/project-management/user-stories)
-> - [Como escrever boas histórias de usuário (User Stories)](https://medium.com/vertice/como-escrever-boas-users-stories-hist%C3%B3rias-de-usu%C3%A1rios-b29c75043fac)
 
 ## Proposta de Valor
 
-**✳️✳️✳️ APRESENTE O DIAGRAMA DA PROPOSTA DE VALOR PARA CADA PERSONA ✳️✳️✳️**
+|1 - Isabel | 2 - João Pereira |
+| --------- | ---------------- |
+| ![Proposta1](<images/Proposta de Valor - 1.jpg>) | ![Proposta2](<images/Proposta de Valor - 2.jpg>) |
 
-##### Proposta de valor para Persona XPTO ⚠️ EXEMPLO ⚠️
 
-![Exemplo de proposta de valor](images/exemplo-proposta-valor.png)
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> O mapa da proposta de valor é uma ferramenta que nos ajuda a definir qual tipo de produto ou serviço melhor atende às personas definidas anteriormente.
 
 ## Requisitos
 
@@ -153,33 +130,27 @@ As tabelas que se seguem apresentam os requisitos funcionais e não funcionais q
 
 ### Requisitos Funcionais
 
-| ID     | Descrição do Requisito                                   | Prioridade |
+| ID     | Descrição do Requisito                                     | Prioridade |
 | ------ | ---------------------------------------------------------- | ---------- |
-| RF-001 | Permitir que o usuário cadastre tarefas ⚠️ EXEMPLO ⚠️ | ALTA       |
-| RF-002 | Emitir um relatório de tarefas no mês ⚠️ EXEMPLO ⚠️ | MÉDIA     |
+| RF-001 | Permitir o recebimento de denúncias de animais abandonados | ALTA |
+| RF-002 | Disponibilizar informações detalhadas da denúncia | ALTA |
+| RF-003 | Permitir gerenciamento de denúncias (aberto, resgatado) | MÉDIA |
+| RF-004 | Permitir cadastro de animais resgatados em aba de adoção | ALTA |
+| RF-005 | Possibilitar upload de fotos e inclusão de informações de saúde e comportamento | MÉDIA |
+| RF-006 | Permitir registro de denúncias de animais abandonados | ALTA       |
+| RF-007 | Gerar e disponibilizar número de protocolo de denúncia | MÉDIA       |
+| RF-008 | Permitir busca de animais para adoção com filtros (porte, idade, etc) | MÉDIA |
+| RF-009 | Exibir informações de saúde dos animais (castração, vacina)| MÉDIA |
 
 ### Requisitos não Funcionais
 
 | ID      | Descrição do Requisito                                                              | Prioridade |
-| ------- | ------------------------------------------------------------------------------------- | ---------- |
-| RNF-001 | O sistema deve ser responsivo para rodar em um dispositivos móvel ⚠️ EXEMPLO ⚠️ | MÉDIA     |
-| RNF-002 | Deve processar requisições do usuário em no máximo 3s ⚠️ EXEMPLO ⚠️          | BAIXA      |
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Os requisitos de um projeto são classificados em dois grupos:
->
-> - [Requisitos Funcionais (RF)](https://pt.wikipedia.org/wiki/Requisito_funcional):
->   correspondem a uma funcionalidade que deve estar presente na plataforma (ex: cadastro de usuário).
-> - [Requisitos Não Funcionais (RNF)](https://pt.wikipedia.org/wiki/Requisito_n%C3%A3o_funcional):
->   correspondem a uma característica técnica, seja de usabilidade, desempenho, confiabilidade, segurança ou outro (ex: suporte a dispositivos iOS e Android).
->
-> Lembre-se que cada requisito deve corresponder à uma e somente uma característica alvo da sua solução. Além disso, certifique-se de que todos os aspectos capturados nas Histórias de Usuário foram cobertos.
->
-> **Orientações**:
->
-> - [O que são Requisitos Funcionais e Requisitos Não Funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
-> - [O que são requisitos funcionais e requisitos não funcionais?](https://analisederequisitos.com.br/requisitos-funcionais-e-requisitos-nao-funcionais-o-que-sao/)
+| ------- | ----------------------------------------------------------------------------------- | ---------- |
+| RNF-001 | Desenvolvimento em HTML, CSS e JavaScript. (código organizado e eficiente). | MÉDIA |
+| RNF-002 | Páginas devem abrir em menos de 5 segundos. | BAIXA |
+| RNF-003 | Interface intuitiva e de fácil uso. | BAIXA |
+| RNF-004 | O site deve ser responsivo. | BAIXA |
+| RNF-005 | O sistema deverá estar disponível 24/7. | MÉDIA |
 
 ## Projeto de Interface
 
@@ -187,52 +158,43 @@ Artefatos relacionados com a interface e a interacão do usuário na proposta de
 
 ### Wireframes
 
-Estes são os protótipos de telas do sistema.
+### Protótipo de Telas
 
-**✳️✳️✳️ COLOQUE AQUI OS PROTÓTIPOS DE TELAS COM TÍTULO E DESCRIÇÃO ✳️✳️✳️**
+#### Home - Page
 
-##### TELA XPTO ⚠️ EXEMPLO ⚠️
+![alt text](<images/Protótipo de Telas/Tela 1.jpg>)
+![alt text](<images/Protótipo de Telas/Tela 2.jpg>)
+![alt text](<images/Protótipo de Telas/Tela 3.jpg>)
 
-Descrição para a tela XPTO
+#### Aba de Denúncia - Denúncia
 
-![Exemplo de wireframe](images/exemplo-wireframe.png)
+![alt text](<images/Protótipo de Telas/Tela 4.jpg>)
+![alt text](<images/Protótipo de Telas/Tela 5.jpg>)
+![alt text](<images/Protótipo de Telas/Tela 6.jpg>)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Wireframes são protótipos das telas da aplicação usados em design de interface para sugerir a estrutura de um site web e seu relacionamentos entre suas páginas. Um wireframe web é uma ilustração semelhante ao layout de elementos fundamentais na interface.
->
-> **Orientações**:
->
-> - [Ferramentas de Wireframes](https://rockcontent.com/blog/wireframes/)
-> - [Figma](https://www.figma.com/)
-> - [Adobe XD](https://www.adobe.com/br/products/xd.html#scroll)
-> - [MarvelApp](https://marvelapp.com/developers/documentation/tutorials/)
+#### Aba de Denúncia - Consulta de Protocolo
+
+![alt text](<images/Protótipo de Telas/Tela 7.jpg>)
+
+#### Aba de Adoção
+
+| Catálogo | Caminho "quero adotar" |
+| -------- | ---------------------- |
+| ![alt text](<images/Protótipo de Telas/Tela 8.jpg>) | ![alt text](<images/Protótipo de Telas/Tela 9.jpg>) |
+
+#### Aba Sobre
+
+![alt text](<images/Protótipo de Telas/Tela 10.jpg>)
+![alt text](<images/Protótipo de Telas/Tela 11.jpg>)
+![alt text](<images/Protótipo de Telas/Tela 12.jpg>)
 
 ### User Flow
 
-**✳️✳️✳️ COLOQUE AQUI O DIAGRAMA DE FLUXO DE TELAS ✳️✳️✳️**
-
-![Exemplo de fluxo de telas](images/exemplo-userflow.png)
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Fluxo de usuário (User Flow) é uma técnica que permite ao desenvolvedor mapear todo fluxo de telas do site ou app. Essa técnica funciona para alinhar os caminhos e as possíveis ações que o usuário pode fazer junto com os membros de sua equipe.
->
-> **Orientações**:
->
-> - [User Flow: O Quê É e Como Fazer?](https://medium.com/7bits/fluxo-de-usu%C3%A1rio-user-flow-o-que-%C3%A9-como-fazer-79d965872534)
-> - [User Flow vs Site Maps](http://designr.com.br/sitemap-e-user-flow-quais-as-diferencas-e-quando-usar-cada-um/)
-> - [Top 25 User Flow Tools &amp; Templates for Smooth](https://www.mockplus.com/blog/post/user-flow-tools)
+![alt text](<images/User Flow.png>)
 
 ### Protótipo Interativo
 
 **✳️✳️✳️ COLOQUE AQUI UM IFRAME COM SEU PROTÓTIPO INTERATIVO ✳️✳️✳️**
-
-✅ [Protótipo Interativo (MarvelApp)](https://marvelapp.com/prototype/4hd6091?emb=1&iosapp=false&frameless=false)  ⚠️ EXEMPLO ⚠️
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Um protótipo interativo apresenta o projeto de interfaces e permite ao usuário navegar pelas funcionalidades como se estivesse lidando com o software pronto. Utilize as mesmas ferramentas de construção de wireframes para montagem do seu protótipo interativo. Inclua o link para o protótipo interativo do projeto.
 
 # Metodologia
 
@@ -244,15 +206,12 @@ Relação de ferramentas empregadas pelo grupo durante o projeto.
 
 | Ambiente                    | Plataforma | Link de acesso                                     |
 | --------------------------- | ---------- | -------------------------------------------------- |
-| Processo de Design Thinking | Miro       | https://miro.com/XXXXXXX ⚠️ EXEMPLO ⚠️        |
-| Repositório de código     | GitHub     | https://github.com/XXXXXXX ⚠️ EXEMPLO ⚠️      |
+| Processo de Design Thinking | Miro       | https://miro.com/app/live-embed/uXjVJSvRFpQ=/?embedMode=view_only_without_ui&moveToViewport=-1549%2C-1179%2C7835%2C3667&embedId=453530841408|
+| Repositório de código       | GitHub     | https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-2-ti1-2401100-excessoanimais.git|
+| Protótipo de Telas          | Figma      | https://www.figma.com/board/kepVe4IaAiIuy9cNVgNPvJ/FLUXO---INTERA%C3%87AO?node-id=0-1&p=f&t=bQCXrZnszdkVXm6Z-0  |
 | Hospedagem do site          | Render     | https://site.render.com/XXXXXXX ⚠️ EXEMPLO ⚠️ |
-| Protótipo Interativo       | MarvelApp  | https://marvelapp.com/XXXXXXX ⚠️ EXEMPLO ⚠️   |
+| Protótipo Interativo        | Figma      | https://www.figma.com/board/kepVe4IaAiIuy9cNVgNPvJ/FLUXO---INTERA%C3%87AO?node-id=0-1&p=f&t=bQCXrZnszdkVXm6Z-0  |
 |                             |            |                                                    |
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Liste as ferramentas empregadas no desenvolvimento do projeto, justificando a escolha delas, sempre que possível. Inclua itens como: (1) Editor de código, (2) )ferramentas de comunicação, (3) )ferramentas de diagramação, (4) )plataformas de hospedagem, entre outras.
 
 ## Gerenciamento do Projeto
 

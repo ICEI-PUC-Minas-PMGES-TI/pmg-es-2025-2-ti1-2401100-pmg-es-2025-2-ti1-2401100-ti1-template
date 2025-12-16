@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Denúncia Enviada com Sucesso - Zoonoses Parceira</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header>
+    <div class="container-header">
+      <div class="logo">
+        <img src="/codigo/ana_julia_sena/Sprint 2/icone_coracao.png" alt="Logo">
+        <h1>Zoonoses Parceira</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#">Como Funciona</a></li>
+          <li><a href="#">Adoção</a></li>
+          <li><button class="btn-login">Login / Cadastrar</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main>
+    <section class="success-section">
+      <div class="icon-success">✔</div>
+      <h2>Denúncia Enviada com Sucesso!</h2>
+      <p class="intro-text">Obrigado por ajudar um animal em necessidade. Sua denúncia foi recebida e será processada pela nossa equipe.</p>
+
+      <div class="box">
+        <h3> Número do Protocolo</h3>
+        <div class="protocol" id="protocolo">------</div>
+        <p class="small">Guarde este número para consultar o status da sua denúncia</p>
+      </div>
+
+      <div class="box">
+        <h3>Próximos Passos</h3>
+        <ol>
+          <li><strong>Análise da Denúncia</strong><br>Nossa equipe analisará as informações fornecidas em até 2 horas.</li>
+          <li><strong>Deslocamento da Equipe</strong><br>Se necessário, nossa equipe se deslocará ao local para o resgate.</li>
+          <li><strong>Atualização do Status</strong><br>Você poderá acompanhar o andamento através do número do protocolo.</li>
+        </ol>
+      </div>
+
+      <div class="box">
+        <h3> Precisa de Ajuda?</h3>
+        <p>Se você tiver dúvidas ou precisar reportar informações adicionais, entre em contato:</p>
+        <p><b>📞 (11) 3456-7890</b><br>
+        <b>✉ contato@zoonosesparceira.gov.br</b></p>
+      </div>
+
+      <div class="buttons">
+        <button class="btn-primary" onclick="consultarStatus()">Consultar Status</button>
+        <button class="btn-secondary" onclick="voltarInicio()">Voltar ao Início</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-about">
+        <h4>Zoonoses Parceira</h4>
+        <p>Conectando cidadãos e o centro de Zoonoses para resgatar, cuidar e encontrar novos lares para animais abandonados.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Links Rápidos</h4>
+        <ul>
+          <li><a href="#">Início</a></li>
+          <li><a href="#">Denunciar Animal</a></li>
+          <li><a href="#">Adoção</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <ul>
+          <li>📞 (11) 3456-7890</li>
+          <li>✉ contato@zoonosesparceira.gov.br</li>
+          <li>🏛 Centro de Zoonoses Municipal</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function gerarProtocolo() {
+      const caracteres = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+      let codigo = "";
+      for (let i = 0; i < 9; i++) {
+        codigo += caracteres.charAt(Math.floor(Math.random() * caracteres.length));
+      }
+      return codigo;
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      const protocolo = document.getElementById("protocolo");
+      protocolo.textContent = gerarProtocolo();
+    });
+
+    function consultarStatus() {
+      alert("Redirecionando para consulta de status...");
+      window.location.href = "consulta-status.html";
+    }
+
+    function voltarInicio() {
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>

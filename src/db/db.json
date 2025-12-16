@@ -1,0 +1,200 @@
+{
+  "usuarios": [
+    {
+      "id": "54ae",
+      "tipoUsuario": "comum",
+      "nome": "Douglas Freitas",
+      "email": "douglasamf14@gmail.com",
+      "senha": "14Douglas$$",
+      "telefone": "31971959202",
+      "animaisAdotados": [],
+      "animaisCurtidos": [],
+      "denunciasFeitas": []
+    },
+    {
+      "id": "be2b",
+      "tipoUsuario": "comum",
+      "nome": "Bernardo Vinhal",
+      "email": "nicobnadal13@gmail.com",
+      "senha": "14Douglas$$",
+      "telefone": "31971959204",
+      "animaisAdotados": [],
+      "animaisCurtidos": [],
+      "denunciasFeitas": []
+    },
+    {
+      "tipoUsuario": "admin",
+      "nome": "Administrador Zoonoses",
+      "email": "admin@zoonoses.com",
+      "senha": "admin",
+      "telefone": "000000000",
+      "id": "ab3c"
+    },
+    {
+      "id": "837a",
+      "tipoUsuario": "comum",
+      "nome": "Daniel Aguiar Pacheco",
+      "email": "danielaguiarpacheco@gmail.com",
+      "senha": "gueros12",
+      "telefone": "31997245373",
+      "animaisAdotados": [],
+      "animaisCurtidos": [],
+      "denunciasFeitas": []
+    }
+  ],
+  "denuncias": [
+    {
+      "status": "Concluído",
+      "id": "1"
+    },
+    {
+      "status": "Concluído",
+      "id": "2094"
+    },
+    {
+      "id": "092f",
+      "endereco": "Rua Fernando Sabino, 06, Serra dos Bandeirantes, Mário Campos",
+      "referencia": "Padaria",
+      "tipo": "Cachorro",
+      "porte": "Médio",
+      "condicao": "Assustado",
+      "observacoes": "Cachorro parece saudável porém abandonado e muito assustado",
+      "nome": "Douglas Freitas",
+      "telefone": "31971959202",
+      "email": "douglasamf14@gmail.com",
+      "status": "Em Andamento",
+      "dataEnvio": "14/12/2025, 22:53:28"
+    }
+  ],
+  "instituicoes": [
+    {
+      "id": "1",
+      "orgao": "Centro de Controle de Zoonoses",
+      "telefone": "(31) 3221-4567",
+      "cnpj": "91.587.653/0001-74",
+      "area": "Savassi",
+      "email": "ctzoonoses.bh@gmail.com"
+    },
+    {
+      "orgao": "Centro de Controle de Zoonoses",
+      "telefone": "(31) 3221-4567",
+      "cnpj": "91.587.653/0001-74",
+      "area": "Buritis",
+      "email": "ctzoonoses.bh@gmail.com",
+      "id": "5f19"
+    }
+  ],
+  "animais": [
+    {
+      "id": "1",
+      "nome": "Luna",
+      "especie": "Cão",
+      "sexo": "Fêmea",
+      "idade": "Adulto",
+      "porte": "Médio",
+      "status": "Vacinado",
+      "cor": "Caramelo",
+      "descricao": "Luna é uma cadela muito carinhosa e tranquila. Adora brincar e se dá bem com crianças e outros animais.",
+      "imagem": "https://placedog.net/600/600?id=1"
+    },
+    {
+      "id": "2",
+      "nome": "Thor",
+      "especie": "Cão",
+      "sexo": "Macho",
+      "idade": "Jovem",
+      "porte": "Grande",
+      "status": "Vacinado",
+      "cor": "Preto",
+      "descricao": "Thor é um cachorro cheio de energia e muito brincalhão. Ideal para famílias ativas que gostam de passeios.",
+      "imagem": "https://placedog.net/600/600?id=2"
+    },
+    {
+      "id": "3",
+      "nome": "Mimi",
+      "especie": "Gato",
+      "sexo": "Fêmea",
+      "idade": "Filhote",
+      "porte": "Pequeno",
+      "status": "Vacinado",
+      "cor": "Cinza",
+      "descricao": "Mimi é uma gatinha curiosa e brincalhona. Adora se esconder em caixas e perseguir bolinhas.",
+      "imagem": "https://placedog.net/600/600?id=10"
+    },
+    {
+      "id": "4",
+      "nome": "Rex",
+      "especie": "Cão",
+      "sexo": "Macho",
+      "idade": "Adulto",
+      "porte": "Grande",
+      "status": "Vacinado",
+      "cor": "Marrom",
+      "descricao": "Rex é um cão muito leal e protetor. Já foi adestrado e sabe vários comandos básicos.",
+      "imagem": "https://placedog.net/600/600?id=3"
+    },
+    {
+      "id": "5",
+      "nome": "Bella",
+      "especie": "Gato",
+      "sexo": "Fêmea",
+      "idade": "Adulto",
+      "porte": "Médio",
+      "status": "Vacinado",
+      "cor": "Branco",
+      "descricao": "Bella é uma gata tranquila e independente. Gosta de carinho no seu próprio tempo e é muito limpa.",
+      "imagem": "https://placedog.net/600/600?id=11"
+    },
+    {
+      "id": "6",
+      "nome": "Bolt",
+      "especie": "Cão",
+      "sexo": "Macho",
+      "idade": "Filhote",
+      "porte": "Pequeno",
+      "status": "Vacinado",
+      "cor": "Branco",
+      "descricao": "Bolt é um filhote muito energético e amoroso. Está aprendendo a fazer suas necessidades no lugar certo.",
+      "imagem": "https://placedog.net/600/600?id=4"
+    },
+    {
+      "id": "df56",
+      "nome": "Astrid",
+      "especie": "Gato",
+      "imagem": "https://placecats.com/bella/300/200",
+      "descricao": "Calma, dócil e muito preguiçosa.",
+      "status": "Disponivel",
+      "sexo": "Fêmea",
+      "idade": "Adulto",
+      "porte": "Médio"
+    }
+  ],
+  "adocoes": [
+    {
+      "id": "1",
+      "animal_id": 2,
+      "data": "2025-10-15",
+      "adotante": "Maria Silva"
+    },
+    {
+      "id": "2",
+      "animal_id": 4,
+      "data": "2025-11-02",
+      "adotante": "João Pereira"
+    }
+  ],
+  "resgates": [
+    {
+      "id": "1",
+      "animal": "Bolt",
+      "data": "2025-11-01",
+      "status": "Concluído"
+    },
+    {
+      "id": "2",
+      "animal": "Lua",
+      "data": "2025-11-06",
+      "status": "Em Andamento"
+    }
+  ]
+}
