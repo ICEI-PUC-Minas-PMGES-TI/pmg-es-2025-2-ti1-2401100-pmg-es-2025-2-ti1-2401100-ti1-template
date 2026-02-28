@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+}
+
+/* HEADER */
+.top-bar {
+  background-color: #FEA1A3;
+  padding: 20px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.header-content h1 {
+  font-size: 24px;
+}
+
+.header-content nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #000;
+}
+
+/* LAYOUT */
+.main-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 30px auto;
+  gap: 30px;
+}
+
+/* SIDEBAR */
+.left-panel {
+  width: 30%;
+}
+
+.legend-area {
+  margin-bottom: 20px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.dot.consulta {
+  background: #e268be;
+}
+
+.dot.exame {
+  background: #D3D3D3;
+}
+
+.divider {
+  margin: 20px 0;
+}
+
+.appointments-list {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.footer-note {
+  margin-top: 20px;
+  color: #006400;
+}
+
+/* CALENDÁRIO */
+.calendar-panel {
+  width: 70%;
+  background: #e6989a;
+  padding: 20px;
+  border-radius: 8px;
+  color: #fff;
+}
+
+.calendar-header {
+    background-color: #e6989a;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+.calendar-header button {
+  background: #fff;
+  color: #FEA1A3;
+  border: none;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.weekdays-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background-color: #e6989a;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.days-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background-color: #e6989a;
+    gap: 1px;
+    border: 1px solid #e6989a;
+}
+.day-cell {
+    background-color: #dd9293;
+    min-height: 100px;
+    padding: 8px;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.day-cell.selected {
+    background-color: #e6989a !important;
+    color: white;
+    border: 2px solid white;
+    transform: scale(1.05);
+    z-index: 2;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.weekdays-grid div {
+  text-align: center;
+  font-weight: bold;
+  padding: 10px 0;
+}
+
+.days-grid div {
+  height: 90px;
+  padding: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+}
+
+.days-grid div:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.day-number {
+  font-weight: bold;
+}
+
+.event-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+}
+
+/* FOOTER */
+.bottom-bar {
+  background: #FEA1A3;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.btn-acessar {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #067018;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .main-container {
+    flex-direction: column;
+  }
+
+  .left-panel,
+  .calendar-panel {
+    width: 100%;
+  }
+}
