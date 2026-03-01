@@ -11,12 +11,12 @@
 
 
 // Página inicial de Login
-const LOGIN_URL = "/modulos/login/login.html";
-let RETURN_URL = "/modulos/login/index.html";
-const API_URL = '/usuarios';
+const LOGIN_URL = "/index.html";
+let RETURN_URL = "/index.html";
+const API_URL = '/cidadaos';
 
-// Objeto para o banco de dados de usuários baseado em JSON
-var db_usuarios = {};
+// Objeto para o banco de dados de cidadãos baseado em JSON
+var db_cidadaos = {};
 
 // Objeto para o usuário corrente
 var usuarioCorrente = {};
@@ -34,7 +34,8 @@ function initLoginApp () {
         if (usuarioCorrenteJSON) {
             usuarioCorrente = JSON.parse (usuarioCorrenteJSON);
         } else {
-            window.location.href = LOGIN_URL;
+            // Comentado para não redirecionar automaticamente
+            // window.location.href = LOGIN_URL;
         }
 
         // REGISTRA LISTENER PARA O EVENTO DE CARREGAMENTO DA PÁGINA PARA ATUALIZAR INFORMAÇÕES DO USUÁRIO
@@ -59,7 +60,7 @@ function carregarUsuarios(callback) {
     fetch(API_URL)
     .then(response => response.json())
     .then(data => {
-        db_usuarios = data;
+        db_cidadaos = data;
         callback ()
     })
     .catch(error => {
@@ -73,8 +74,8 @@ function loginUser (login, senha) {
 
     // Verifica todos os itens do banco de dados de usuarios 
     // para localizar o usuário informado no formulario de login
-    for (var i = 0; i < db_usuarios.length; i++) {
-        var usuario = db_usuarios[i];
+    for (var i = 0; i < db_cidadaos.length; i++) {
+        var usuario = db_cidadaos[i];
 
         // Se encontrou login, carrega usuário corrente e salva no Session Storage
         if (login == usuario.login && senha == usuario.senha) {
@@ -98,7 +99,8 @@ function loginUser (login, senha) {
 // Apaga os dados do usuário corrente no sessionStorage
 function logoutUser () {
     sessionStorage.removeItem ('usuarioCorrente');
-    window.location = LOGIN_URL;
+    // Comentado para não redirecionar automaticamente
+    // window.location = LOGIN_URL;
 }
 
 function addUser (nome, login, senha, email) {
@@ -117,7 +119,7 @@ function addUser (nome, login, senha, email) {
         .then(response => response.json())
         .then(data => {
             // Adiciona o novo usuário na variável db_usuarios em memória
-            db_usuarios.push (usuario);
+            db_cidadaos.push (usuario);
             displayMessage("Usuário inserido com sucesso");
         })
         .catch(error => {
@@ -136,3 +138,16 @@ function showUserInfo (element) {
 
 // Inicializa as estruturas utilizadas pelo LoginApp
 initLoginApp ();
+
+// Login automático temporário para desenvolvimento
+if (!sessionStorage.getItem('usuarioCorrente')) {
+    // Simula login do usuário joaozinho
+    const usuarioTemp = {
+        id: 3,
+        login: "joaozinho",
+        email: "joaozinho@gmail.com",
+        nome: "Joãozinho"
+    };
+    sessionStorage.setItem('usuarioCorrente', JSON.stringify(usuarioTemp));
+    usuarioCorrente = usuarioTemp;
+}
