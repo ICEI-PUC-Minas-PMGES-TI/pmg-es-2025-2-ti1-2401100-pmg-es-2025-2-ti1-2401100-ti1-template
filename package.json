@@ -1,0 +1,18 @@
+{
+  "name": "pmg-es-2025-2-ti1-2401100-obraspublicas",
+  "version": "2.0.0",
+  "description": "O projeto tem como objetivo criar uma plataforma digital que centralize informações sobre obras públicas em Belo Horizonte, reunindo dados como prazos, custos, status de execução e responsáveis. A ideia é transformar informações que hoje são dispersas e burocráticas em algo acessível, transparente e fácil de entender pela população.",
+  "private": true,
+  "scripts": {
+    "dev": "docker compose up --build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-2-ti1-2401100-obraspublicas.git"
+  },
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-2-ti1-2401100-obraspublicas/issues"
+  },
+  "homepage": "https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-2-ti1-2401100-obraspublicas#readme"
+}
